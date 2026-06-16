@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layoutResult"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#020617"
+    android:padding="30dp">
+
+    <TextView
+        android:id="@+id/tvResultIcon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🏆"
+        android:textSize="100sp"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:id="@+id/tvResultTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="이름님, 결과"
+        android:textColor="#d946ef"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/tvResultSub"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="상세 결과 메시지"
+        android:textColor="#cbd5e1"
+        android:textSize="20sp"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:lineSpacingMultiplier="1.4"/>
+
+    <Button
+        android:id="@+id/btnRestart"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:text="내일 도전하기"
+        android:layout_marginTop="40dp"
+        android:backgroundTint="#8b5cf6"/>
+
+</LinearLayout>
